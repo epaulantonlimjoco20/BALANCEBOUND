@@ -1,0 +1,8 @@
+{
+  "name": "BalanceBound.Runtime",
+  "rootNamespace": "BalanceBound",
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ]
+}

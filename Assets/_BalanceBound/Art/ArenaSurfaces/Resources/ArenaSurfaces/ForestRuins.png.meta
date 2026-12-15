@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: b440a712314769742b09a51dfaebd2b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1672045949537101201
+    second: ForestRuins_0
+  - first:
+      213: -1823981248261045963
+    second: ForestRuins_1
+  - first:
+      213: 6903096291020813686
+    second: ForestRuins_2
+  - first:
+      213: 3101404959488635089
+    second: ForestRuins_3
+  - first:
+      213: 5199231701242356534
+    second: ForestRuins_4
+  - first:
+      213: -7377274927287004946
+    second: ForestRuins_5
+  - first:
+      213: -3101266157086025319
+    second: ForestRuins_6
+  - first:
+      213: -5890284848040080367
+    second: ForestRuins_7
+  - first:
+      213: 1893114652772614497
+    second: ForestRuins_8
+  - first:
+      213: 6207000019491518181
+    second: ForestRuins_9
+  - first:
+      213: 4081373442124814410
+    second: ForestRuins_10
+  - first:
+      213: -8547128800625427079
+    second: ForestRuins_11
+  - first:
+      213: 835120266043057048
+    second: ForestRuins_12
+  - first:
+      213: -381663109806769517
+    second: ForestRuins_13
+  - first:
+      213: 5671742707818504367
+    second: ForestRuins_14
+  - first:
+      213: 52762188276909025
+    second: ForestRuins_15
+  - first:
+      213: -9219689014950412364
+    second: ForestRuins_16
+  - first:
+      213: 6365296279669781585
+    second: ForestRuins_17
+  - first:
+      213: -7504287472454720951
+    second: ForestRuins_18
+  - first:
+      213: -4976710578620609929
+    second: ForestRuins_19
+  - first:
+      213: 6384254052242892852
+    second: ForestRuins_20
+  - first:
+      213: -5191662782878998693
+    second: ForestRuins_21
+  - first:
+      213: -3796242832564491695
+    second: ForestRuins_22
+  - first:
+      213: 4861715193017313245
+    second: ForestRuins_23
+  - first:
+      213: -5912602697851704905
+    second: ForestRuins_24
+  - first:
+      213: 5919615223071978207
+    second: ForestRuins_25
+  - first:
+      213: -1929672926536094536
+    second: ForestRuins_26
+  - first:
+      213: -6452978440686985621
+    second: ForestRuins_27
+  - first:
+      213: 7252955022552613079
+    second: ForestRuins_28
+  - first:
+      213: 7011197074896891741
+    second: ForestRuins_29
+  - first:
+      213: 5687377244213660047
+    second: ForestRuins_30
+  - first:
+      213: 105876304192415644
+    second: ForestRuins_31
+  - first:
+      213: 4739542130857185967
+    second: ForestRuins_32
+  - first:
+      213: 7390708456692897721
+    second: ForestRuins_33
+  - first:
+      213: -8370660669375298766
+    second: ForestRuins_34
+  - first:
+      213: -9109179699196339456
+    second: ForestRuins_35
+  - first:
+      213: -1464200540639076704
+    second: ForestRuins_36
+  - first:
+      213: -7773999187284916974
+    second: ForestRuins_37
+  - first:
+      213: -2561193859030829861
+    second: ForestRuins_38
+  - first:
+      213: -7644268662017718127
+    second: ForestRuins_39
+  - first:
+      213: -5439234640034939611
+    second: ForestRuins_40
+  - first:
+      213: -6237447834522837185
+    second: ForestRuins_41
+  - first:
+      213: -6703498210452476779
+    second: ForestRuins_42
+  - first:
+      213: -7038105908015139389
+    second: ForestRuins_43
+  - first:
+      213: 7058254300523585254
+    second: ForestRuins_44
+  - first:
+      213: -7960285583843613427
+    second: ForestRuins_45
+  - first:
+      213: 8633535798362466657
+    second: ForestRuins_46
+  - first:
+      213: 5394140587196310033
+    second: ForestRuins_47
+  - first:
+      213: 6407395012595362248
+    second: ForestRuins_48
+  - first:
+      213: -1754165521563801584
+    second: ForestRuins_49
+  - first:
+      213: -5750374700386041393
+    second: ForestRuins_50
+  - first:
+      213: -8583361525616453673
+    second: ForestRuins_51
+  - first:
+      213: -809443537994566938
+    second: ForestRuins_52
+  - first:
+      213: 4798749408603135073
+    second: ForestRuins_53
+  - first:
+      213: 5438448885716464619
+    second: ForestRuins_54
+  - first:
+      213: 7451188211332080534
+    second: ForestRuins_55
+  - first:
+      213: -3304250129412717088
+    second: ForestRuins_56
+  - first:
+      213: -3104812234233591281
+    second: ForestRuins_57
+  - first:
+      213: 5636418780048748003
+    second: ForestRuins_58
+  - first:
+      213: 3040468943177556908
+    second: ForestRuins_59
+  - first:
+      213: 3136814248309714825
+    second: ForestRuins_60
+  - first:
+      213: 6933610434578604851
+    second: ForestRuins_61
+  - first:
+      213: -617128725067841953
+    second: ForestRuins_62
+  - first:
+      213: -8459970871683024472
+    second: ForestRuins_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Beam
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 627
+        width: 1736
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8955224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cec09ffdc7d22d571bf3be13226fb26
+      internalID: -498419043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 45
+        width: 458
+        height: 456
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2fadce384192efacc3da329781ee203
+      internalID: -1175221888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ff26208c985264d459d44a3e9dc5b8f1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Beam: -498419043
+      Support: -1175221888
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

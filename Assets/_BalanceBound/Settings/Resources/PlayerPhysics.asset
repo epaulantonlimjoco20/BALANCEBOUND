@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ca01582d1aaa422248b61218f8a5404, type: 3}
+  m_Name: PlayerPhysics
+  m_EditorClassIdentifier:
+  mass: 1.2
+  radius: 0.58
+  maximumSpeed: 3.6
+  acceleration: 22
+  braking: 18
+  airAcceleration: 6
+  jumpImpulse: 6.5
+  coyoteTime: 0.1
+  jumpBuffer: 0.12
+  friction: 0.65
+  angularDamping: 1.7
+  jumpAlongSurfaceNormal: 0

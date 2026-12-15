@@ -1,0 +1,15 @@
+{
+  "name": "BalanceBound.EditModeTests",
+  "references": [
+    "BalanceBound.Runtime",
+    "BalanceBound.Editor",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

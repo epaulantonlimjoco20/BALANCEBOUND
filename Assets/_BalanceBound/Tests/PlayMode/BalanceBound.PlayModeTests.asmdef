@@ -1,0 +1,11 @@
+{
+  "name": "BalanceBound.PlayModeTests",
+  "references": [
+    "BalanceBound.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

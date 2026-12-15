@@ -1,0 +1,330 @@
+{
+  "name": "BalanceBound",
+  "maps": [
+    {
+      "name": "Player1",
+      "id": "611280e3-4900-57fb-afad-d5b452d812a5",
+      "actions": [
+        {
+          "name": "Move",
+          "type": "Value",
+          "id": "2cf17fe6-da43-5979-9777-1f615b473f6d",
+          "expectedControlType": "Axis",
+          "processors": "AxisDeadzone(min=0.15,max=0.95)",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Jump",
+          "type": "Button",
+          "id": "aab95329-9f3e-5ecb-9aac-fc924350a000",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Pause",
+          "type": "Button",
+          "id": "22f0437c-0782-53c6-9c8e-7e07f482c195",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "Keyboard",
+          "id": "ff079541-bd8c-5b5e-ab38-1c2c34b6b343",
+          "path": "1DAxis",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Move",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "negative",
+          "id": "e08b4c23-87f2-5b33-bdf0-57116bc783d0",
+          "path": "<Keyboard>/a",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "f8bb3407-bc1d-5591-9e6a-3b46fc2a70b9",
+          "path": "<Keyboard>/d",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "",
+          "id": "63436b65-e292-5e8a-bfee-f2a3c93864a9",
+          "path": "<Gamepad>/leftStick/x",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "45c2ab12-e918-5827-9a82-d1112e0f0246",
+          "path": "<Gamepad>/dpad/x",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "bc563168-62ee-5571-9b65-ccd52f0f6b93",
+          "path": "<Keyboard>/w",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "8f541f39-4d91-5fc1-8c0b-6b4e412d7e76",
+          "path": "<Keyboard>/space",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "90792ff3-1a19-5462-b25e-5d20030061ee",
+          "path": "<Gamepad>/buttonSouth",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "d596154d-97f0-5453-85d0-52a3a6ade08d",
+          "path": "<Gamepad>/start",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Pause",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "b5f465f2-0266-5d40-967b-81638df4201c",
+          "path": "<Keyboard>/escape",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP1",
+          "action": "Pause",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    },
+    {
+      "name": "Player2",
+      "id": "d698f584-cec6-5d65-b3ba-548a546c8714",
+      "actions": [
+        {
+          "name": "Move",
+          "type": "Value",
+          "id": "b2b50fcd-b0e6-502f-9299-2ef76b9d2f6d",
+          "expectedControlType": "Axis",
+          "processors": "AxisDeadzone(min=0.15,max=0.95)",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Jump",
+          "type": "Button",
+          "id": "2d4bb711-a25a-5335-9bd2-35ee2f986eb4",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Pause",
+          "type": "Button",
+          "id": "32483c5f-7fe6-59ad-8ccd-f43ca0513f55",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "Keyboard",
+          "id": "9498a99c-9b21-586f-8580-8270fe180856",
+          "path": "1DAxis",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Move",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "negative",
+          "id": "69971d32-8148-5fe1-97b0-d1f049accf00",
+          "path": "<Keyboard>/leftArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "positive",
+          "id": "ce51264b-6abc-5dbc-8bc3-172c92af086f",
+          "path": "<Keyboard>/rightArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "",
+          "id": "7fe4f94b-2230-5367-99ae-0f3762e60cfe",
+          "path": "<Gamepad>/leftStick/x",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "82df5f12-187c-5ff6-838f-dc198f85f69e",
+          "path": "<Gamepad>/dpad/x",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "f5c50c36-fc39-581a-8f33-669dbb46ea60",
+          "path": "<Keyboard>/upArrow",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "1a9fd47a-2e47-592b-a763-effecffe73aa",
+          "path": "<Keyboard>/rightCtrl",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "004cd629-eda9-53f5-ad37-c4a030a2f55f",
+          "path": "<Gamepad>/buttonSouth",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Jump",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "9d980b36-ffcc-5f4c-ba1e-4d08d7427865",
+          "path": "<Gamepad>/start",
+          "interactions": "",
+          "processors": "",
+          "groups": "Gamepad",
+          "action": "Pause",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "195a45a7-d3c3-5cc0-9283-2017ef771fae",
+          "path": "<Keyboard>/escape",
+          "interactions": "",
+          "processors": "",
+          "groups": "KeyboardP2",
+          "action": "Pause",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": [
+    {
+      "name": "KeyboardP1",
+      "bindingGroup": "KeyboardP1",
+      "devices": [
+        {
+          "devicePath": "<Keyboard>",
+          "isOptional": false,
+          "isOR": false
+        }
+      ]
+    },
+    {
+      "name": "KeyboardP2",
+      "bindingGroup": "KeyboardP2",
+      "devices": [
+        {
+          "devicePath": "<Keyboard>",
+          "isOptional": false,
+          "isOR": false
+        }
+      ]
+    },
+    {
+      "name": "Gamepad",
+      "bindingGroup": "Gamepad",
+      "devices": [
+        {
+          "devicePath": "<Gamepad>",
+          "isOptional": false,
+          "isOR": false
+        }
+      ]
+    }
+  ]
+}

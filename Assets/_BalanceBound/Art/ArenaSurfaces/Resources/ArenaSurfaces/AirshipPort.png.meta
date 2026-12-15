@@ -1,0 +1,279 @@
+fileFormatVersion: 2
+guid: 48a1a7b76e1bc8e4d853c7287038e7f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7501962028607860215
+    second: AirshipPort_0
+  - first:
+      213: -7134033325134722540
+    second: AirshipPort_1
+  - first:
+      213: -1399572503004613505
+    second: AirshipPort_2
+  - first:
+      213: -2783443081324469182
+    second: AirshipPort_3
+  - first:
+      213: -8940608848670152995
+    second: AirshipPort_4
+  - first:
+      213: 9126282535002845439
+    second: AirshipPort_5
+  - first:
+      213: 7859458814510727734
+    second: AirshipPort_6
+  - first:
+      213: -8033485345414447164
+    second: AirshipPort_7
+  - first:
+      213: -6462507053568261490
+    second: AirshipPort_8
+  - first:
+      213: -7505464821926420525
+    second: AirshipPort_9
+  - first:
+      213: -8188501328757384200
+    second: AirshipPort_10
+  - first:
+      213: -4825791687864406586
+    second: AirshipPort_11
+  - first:
+      213: 6138976919356199531
+    second: AirshipPort_12
+  - first:
+      213: 1261038118879487189
+    second: AirshipPort_13
+  - first:
+      213: -2020775273190549087
+    second: AirshipPort_14
+  - first:
+      213: -329509385664131609
+    second: AirshipPort_15
+  - first:
+      213: -2370840609723126721
+    second: AirshipPort_16
+  - first:
+      213: 4930131195924892244
+    second: AirshipPort_17
+  - first:
+      213: 6338813206399217375
+    second: AirshipPort_18
+  - first:
+      213: -1553547079753720043
+    second: AirshipPort_19
+  - first:
+      213: -2208192520862043171
+    second: AirshipPort_20
+  - first:
+      213: 6366576888688279524
+    second: AirshipPort_21
+  - first:
+      213: -8977314841661804481
+    second: AirshipPort_22
+  - first:
+      213: 3777838052135190787
+    second: AirshipPort_23
+  - first:
+      213: -7080466992386801611
+    second: AirshipPort_24
+  - first:
+      213: 39062952313176371
+    second: AirshipPort_25
+  - first:
+      213: -5783177225266148207
+    second: AirshipPort_26
+  - first:
+      213: 3372072689138502928
+    second: AirshipPort_27
+  - first:
+      213: -2014971313255586073
+    second: AirshipPort_28
+  - first:
+      213: -4768688504043073143
+    second: AirshipPort_29
+  - first:
+      213: 7418061487439185383
+    second: AirshipPort_30
+  - first:
+      213: 5833070190537791161
+    second: AirshipPort_31
+  - first:
+      213: -1533548786001698639
+    second: AirshipPort_32
+  - first:
+      213: 5124426369719813904
+    second: AirshipPort_33
+  - first:
+      213: 7196927393662034578
+    second: AirshipPort_34
+  - first:
+      213: -2732511945869015117
+    second: AirshipPort_35
+  - first:
+      213: 5638635028777370236
+    second: AirshipPort_36
+  - first:
+      213: 7506528820153573970
+    second: AirshipPort_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Beam
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 654
+        width: 1740
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89320385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d30478f71a6bf5bd43e56977df0390f6
+      internalID: 1863539969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 45
+        width: 465
+        height: 470
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d54397c882a000d3c1d6fff97ead13
+      internalID: 1560576961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 92a406d44637b794383f4c65f7717a5c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Beam: 1863539969
+      Support: 1560576961
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

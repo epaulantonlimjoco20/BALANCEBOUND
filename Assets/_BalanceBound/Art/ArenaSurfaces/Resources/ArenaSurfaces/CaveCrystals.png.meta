@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 2dd4808baa078bf4080f8d673eda523f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4976686490435473424
+    second: CaveCrystals_0
+  - first:
+      213: 626976144205727483
+    second: CaveCrystals_1
+  - first:
+      213: -906129977034582283
+    second: CaveCrystals_2
+  - first:
+      213: 3556885102596111934
+    second: CaveCrystals_3
+  - first:
+      213: 6600746899607290176
+    second: CaveCrystals_4
+  - first:
+      213: 6802305938084032971
+    second: CaveCrystals_5
+  - first:
+      213: -7949537292749821511
+    second: CaveCrystals_6
+  - first:
+      213: 3017400956061583404
+    second: CaveCrystals_7
+  - first:
+      213: -4218669894531891544
+    second: CaveCrystals_8
+  - first:
+      213: 8360361846004853315
+    second: CaveCrystals_9
+  - first:
+      213: -7394534759223826519
+    second: CaveCrystals_10
+  - first:
+      213: 8261173031311469584
+    second: CaveCrystals_11
+  - first:
+      213: -473836527771034318
+    second: CaveCrystals_12
+  - first:
+      213: 6689347641713575589
+    second: CaveCrystals_13
+  - first:
+      213: -601055619084351891
+    second: CaveCrystals_14
+  - first:
+      213: -507727492131541341
+    second: CaveCrystals_15
+  - first:
+      213: 5081192327001803667
+    second: CaveCrystals_16
+  - first:
+      213: -8392814355264827351
+    second: CaveCrystals_17
+  - first:
+      213: -3949407245743878324
+    second: CaveCrystals_18
+  - first:
+      213: -5328947593811207309
+    second: CaveCrystals_19
+  - first:
+      213: 8229923604090150876
+    second: CaveCrystals_20
+  - first:
+      213: 5670828737151249663
+    second: CaveCrystals_21
+  - first:
+      213: 4991548676982040725
+    second: CaveCrystals_22
+  - first:
+      213: 6436840048119917476
+    second: CaveCrystals_23
+  - first:
+      213: 279682891363016667
+    second: CaveCrystals_24
+  - first:
+      213: -634742399482864107
+    second: CaveCrystals_25
+  - first:
+      213: 238713875449960181
+    second: CaveCrystals_26
+  - first:
+      213: -158219054414844006
+    second: CaveCrystals_27
+  - first:
+      213: -964188666927198359
+    second: CaveCrystals_28
+  - first:
+      213: -4786038370649843408
+    second: CaveCrystals_29
+  - first:
+      213: 8192587061432982424
+    second: CaveCrystals_30
+  - first:
+      213: 8103895417168789322
+    second: CaveCrystals_31
+  - first:
+      213: -4763091716332144004
+    second: CaveCrystals_32
+  - first:
+      213: 8165558887751876711
+    second: CaveCrystals_33
+  - first:
+      213: 6167575802177792169
+    second: CaveCrystals_34
+  - first:
+      213: -6642816111306335149
+    second: CaveCrystals_35
+  - first:
+      213: -6088860267491730057
+    second: CaveCrystals_36
+  - first:
+      213: -5335269354556508622
+    second: CaveCrystals_37
+  - first:
+      213: 7503612291530171482
+    second: CaveCrystals_38
+  - first:
+      213: 122018286598597811
+    second: CaveCrystals_39
+  - first:
+      213: 94307823364103315
+    second: CaveCrystals_40
+  - first:
+      213: 3816797886888018892
+    second: CaveCrystals_41
+  - first:
+      213: -7666905190936412440
+    second: CaveCrystals_42
+  - first:
+      213: 6222218417477424352
+    second: CaveCrystals_43
+  - first:
+      213: 8749842033136340518
+    second: CaveCrystals_44
+  - first:
+      213: 5217099454445331827
+    second: CaveCrystals_45
+  - first:
+      213: -7957316281368114932
+    second: CaveCrystals_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Beam
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 609
+        width: 1734
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89115644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d4422c47a03effabb70bc86e3462b6
+      internalID: -1153611812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 42
+        width: 474
+        height: 473
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa006c4b2fef8ed9df5d0f53e9673a3
+      internalID: -268588011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 486a087888ddc254c8265c017aa19732
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Beam: -1153611812
+      Support: -268588011
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
