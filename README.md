@@ -1,13 +1,20 @@
 # BALANCEBOUND
 
-BALANCEBOUND is a local two-player Unity game played on a seesaw. Both players share the same moving surface, so a jump or landing on one side can change the footing on the other. Eleven arenas vary the terrain and hazards.
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 
-## Play on Windows
+Two players share one seesaw. Land hard on your side and the other end tips up under your partner’s feet. Work together to stay on in Classic or face each other in Competitive.
 
-[Download the standalone Windows build](https://github.com/epaulantonlimjoco20/BALANCEBOUND/releases/download/windows-standalone/BALANCEBOUND.exe). Run **BALANCEBOUND.exe** on 64-bit Windows. The launcher unpacks its game files automatically. Unity Editor is not required.
+**[Play on Windows](https://github.com/epaulantonlimjoco20/BALANCEBOUND/releases/download/windows-standalone/BALANCEBOUND.exe)** · 64-bit · The launcher unpacks the game automatically.
 
-## Start a match
+## Play together
 
-Open `Assets/_BalanceBound/Scenes/MainMenu.unity` in Unity and press **Play**. Choose **Classic** or **Competitive**, set the difficulty and round count, then pick an arena. Assign each player's input device and ready both players to start.
+Pick an arena, assign each player a device and mark both players ready. You can share one keyboard.
 
-Game logic lives in `Assets/_BalanceBound/Scripts`. The tests in `Assets/_BalanceBound/Tests` cover seesaw physics, device input and match flow.
+| Action | Player 1 | Player 2 |
+| --- | --- | --- |
+| Move | A / D | ← / → |
+| Jump | W or Space | ↑ or Right Ctrl |
+
+## Run in Unity
+
+Open the project in **Unity 6000.6.4f1**, load [MainMenu.unity](Assets/_BalanceBound/Scenes/MainMenu.unity) and press **Play**.
